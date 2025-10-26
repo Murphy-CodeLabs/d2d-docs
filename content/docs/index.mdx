@@ -1,0 +1,102 @@
+---
+title: D2D
+description: Democratizing smart contract deployment on Solana through community-powered lending and MPC-based deployment
+---
+
+## Project Overview
+
+**D2D (Deploy-to-Deploy)** aims to democratize smart contract deployment on Solana, making it accessible, private, and affordable for every developer.
+
+While deploying a Solana program to mainnet can cost over **$1000 USD** in rent and fees, D2D enables developers to deploy for as low as **$5/month**, thanks to a **community-powered lending and MPC-based deployment system**.
+
+## Vision
+
+D2D introduces a **decentralized deploy pool**, powered by the community, that allows:
+
+- Users (holders) to deposit SOL into a vault pool
+- Developers to request to borrow SOL for program deployment
+- Lenders to earn more than 10% APY when pool utilization reaches 100%
+- Community governance to ensure transparent decision making
+
+## Documentation Sections
+
+<Cards>
+  <Card
+    title="D2D Overview"
+    href="/docs/d2d-overview"
+    description="Complete project overview, problem statement, and solution architecture"
+  />
+  <Card
+    title="Technical Architecture"
+    href="/docs/technical-architecture"
+    description="Smart contracts, MPC integration, and technical implementation details"
+  />
+  <Card
+    title="Governance System"
+    href="/docs/governance-system"
+    description="DAO voting, lending mechanics, and community governance"
+  />
+  <Card
+    title="MPC Integration"
+    href="/docs/mpc-integration"
+    description="Arcium MPC integration for private and decentralized deployment"
+  />
+  <Card
+    title="Roadmap"
+    href="/docs/roadmap"
+    description="Future milestones, development phases, and ecosystem growth"
+  />
+</Cards>
+
+## Core Problem
+
+Today, many developers stop at devnet or testnet due to:
+
+- High cost of program deployment (rent, upgrade authority, and storage)
+- Complex infrastructure for maintaining deployment accounts and authority management
+- Privacy concerns when deploying through shared or centralized systems
+
+This creates a significant gap between innovation and real adoption—hundreds of great ideas never reach mainnet.
+
+## D2D Solution
+
+D2D introduces a decentralized deploy pool that connects developers and SOL lenders through smart contracts:
+
+1. Users deposit SOL into a vault pool.
+2. Developers request SOL to deploy programs, specifying the amount, duration, and repayment fee in USDC.
+3. Lenders approve or automatically lend based on parameters and earn yield.
+4. If the deployment is not completed within three days, the request is automatically canceled and funds are returned.
+
+The entire process is powered by **MPC (Multi-Party Computation)** integration with **Arcium**, ensuring private, verifiable, and decentralized deployment without centralized key control.
+
+## Technical Architecture
+
+- **Vault Program:** Manages SOL deposits and withdrawals.
+- **Lending Program:** Handles loan requests, approvals, and repayments.
+- **MPC Deployer (Arcium):** Executes secure, private, and decentralized program deployment.
+- **Governance Layer:** DAO-based decision making for pool management and configuration.
+
+## Key Advantages
+
+| Feature         | D2D                        | Traditional Deployment |
+| --------------- | -------------------------- | ---------------------- |
+| Deployment Cost | ~$5/month                  | ~$1000+ rent           |
+| Privacy         | Encrypted (via Arcium MPC) | Public                 |
+| Governance      | Community-driven           | Centralized            |
+| Accessibility   | Open to all developers     | Only well-funded teams |
+| Impact          | Expands ecosystem          | Limited growth         |
+
+## Impact on the Solana Ecosystem
+
+- Up to 200× increase in mainnet program deployments
+- Millions of SOL temporarily locked, reducing circulating supply
+- Projected 3% ecosystem valuation growth (~$3B) by 2027
+- Empowering over 10,000 developers to deploy and test on mainnet
+
+## Roadmap
+
+- **Q4 2025:** MVP launch on Solana devnet with Arcium MPC integration
+- **Q1 2026:** Mainnet launch with lending pool and governance system
+- **Q2 2026:** Expansion to other SVM-compatible chains (Kaia, Eclipse)
+- **Q4 2026:** Revenue-sharing and staking incentives rollout
+- **2027:** Target $3B in ecosystem value and 10,000 active on-chain deployments

@@ -1,0 +1,7 @@
+{
+  "title": "D2D - Deploy-to-Deploy",
+  "description": "Democratizing smart contract deployment on Solana through community-powered lending and MPC-based deployment",
+  "icon": "Rocket",
+  "root": true,
+  "pages": ["---Introduction---", "index"]
+}
